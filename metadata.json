@@ -1,0 +1,6 @@
+{
+  "name": "Hòa Âm Tinh Tú",
+  "description": "Trò chơi nối sao giải đố tạo giai điệu đàn theo số ngôi sao đang phát sáng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
